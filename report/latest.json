@@ -1,6 +1,6 @@
 {
  "tradeDate": "2026-11-27",
- "generatedAt": "2026-11-28T05:50:18+08:00",
+ "generatedAt": "2026-11-30T15:35:08+08:00",
  "isLatestTradingDayToday": false,
  "taiex": {
   "close": {
@@ -1006,7 +1006,7 @@
   ],
   "status": "ok",
   "source": "TWSE",
-  "asOf": "2026-11-28"
+  "asOf": "2026-11-30"
  },
  "attribution": "資料來源:臺灣證券交易所(開放資料)、FinMind",
  "disclaimer": "本頁僅彙整臺灣證券交易所公開資料,不提供任何投資建議。"

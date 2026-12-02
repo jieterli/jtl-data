@@ -1,70 +1,70 @@
 {
- "tradeDate": "2026-12-01",
- "generatedAt": "2026-12-02T12:53:54+08:00",
- "isLatestTradingDayToday": false,
+ "tradeDate": "2026-12-02",
+ "generatedAt": "2026-12-02T15:35:05+08:00",
+ "isLatestTradingDayToday": true,
  "taiex": {
   "close": {
-   "value": 4154004,
+   "value": 4125201,
    "scale": 2,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   "open": {
-   "value": 4111857,
+   "value": 4226238,
    "scale": 2,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   "high": {
-   "value": 4229120,
+   "value": 4265536,
    "scale": 2,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   "low": {
-   "value": 4111857,
+   "value": 4088415,
    "scale": 2,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   "tradeValue": {
-   "value": 1042833122430,
+   "value": 1019875488256,
    "scale": 0,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   "tradeVolume": {
-   "value": 12604360605,
+   "value": 12365861881,
    "scale": 0,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   "transaction": {
-   "value": 4524685,
+   "value": 4783382,
    "scale": 0,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   "change": {
-   "value": 42049,
+   "value": -28803,
    "scale": 2,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   "changePct": {
-   "value": 102,
+   "value": -69,
    "scale": 2,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   }
  },
  "breadth": {
@@ -74,7 +74,7 @@
    "status": "unavailable",
    "source": "TWSE",
    "asOf": "2026-06-05",
-   "note": "開放版停在 2026-06-05,非 2026-12-01"
+   "note": "開放版停在 2026-06-05,非 2026-12-02"
   },
   "declines": {
    "value": null,
@@ -82,7 +82,7 @@
    "status": "unavailable",
    "source": "TWSE",
    "asOf": "2026-06-05",
-   "note": "開放版停在 2026-06-05,非 2026-12-01"
+   "note": "開放版停在 2026-06-05,非 2026-12-02"
   },
   "unchanged": {
    "value": null,
@@ -90,53 +90,53 @@
    "status": "unavailable",
    "source": "TWSE",
    "asOf": "2026-06-05",
-   "note": "開放版停在 2026-06-05,非 2026-12-01"
+   "note": "開放版停在 2026-06-05,非 2026-12-02"
   }
  },
  "heavyweights": {
   "2330": {
    "name": "台積電",
    "close": {
+    "value": 231000,
+    "scale": 2,
+    "status": "ok",
+    "source": "FinMind",
+    "asOf": "2026-12-02"
+   },
+   "change": {
+    "value": 3000,
+    "scale": 2,
+    "status": "ok",
+    "source": "FinMind",
+    "asOf": "2026-12-02"
+   },
+   "open": {
+    "value": 234000,
+    "scale": 2,
+    "status": "ok",
+    "source": "FinMind",
+    "asOf": "2026-12-02"
+   },
+   "high": {
+    "value": 235000,
+    "scale": 2,
+    "status": "ok",
+    "source": "FinMind",
+    "asOf": "2026-12-02"
+   },
+   "low": {
     "value": 228000,
     "scale": 2,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
-   },
-   "change": {
-    "value": 0,
-    "scale": 2,
-    "status": "ok",
-    "source": "FinMind",
-    "asOf": "2026-12-01"
-   },
-   "open": {
-    "value": 227000,
-    "scale": 2,
-    "status": "ok",
-    "source": "FinMind",
-    "asOf": "2026-12-01"
-   },
-   "high": {
-    "value": 233500,
-    "scale": 2,
-    "status": "ok",
-    "source": "FinMind",
-    "asOf": "2026-12-01"
-   },
-   "low": {
-    "value": 227000,
-    "scale": 2,
-    "status": "ok",
-    "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    },
    "tradeValue": {
-    "value": 92405821913,
+    "value": 68958520215,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    }
   }
  },
@@ -823,103 +823,103 @@
   "status": "ok",
   "source": "TWSE",
   "asOf": "2026-12-01",
-  "staleVsTradeDate": false
+  "staleVsTradeDate": true
  },
  "institutional": {
   "dealerSelf": {
    "label": "自營商(自行買賣)",
    "buy": {
-    "value": 10479313266,
+    "value": 10233309457,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    },
    "sell": {
-    "value": 11613407073,
+    "value": 13446572344,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    },
    "net": {
-    "value": -1134093807,
+    "value": -3213262887,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    }
   },
   "dealerHedging": {
    "label": "自營商(避險)",
    "buy": {
-    "value": 4328355598,
+    "value": 2708025120,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    },
    "sell": {
-    "value": 2994530141,
+    "value": 5189323170,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    },
    "net": {
-    "value": 1333825457,
+    "value": -2481298050,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    }
   },
   "investmentTrust": {
    "label": "投信",
    "buy": {
-    "value": 60694171070,
+    "value": 43658681400,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    },
    "sell": {
-    "value": 36110345182,
+    "value": 38757892914,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    },
    "net": {
-    "value": 24583825888,
+    "value": 4900788486,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    }
   },
   "foreign": {
    "label": "外資及陸資(不含外資自營商)",
    "buy": {
-    "value": 397197254090,
+    "value": 385501719590,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    },
    "sell": {
-    "value": 395436568444,
+    "value": 385768837647,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    },
    "net": {
-    "value": 1760685646,
+    "value": -267118057,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    }
   },
   "foreignDealer": {
@@ -929,45 +929,45 @@
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    },
    "sell": {
     "value": 0,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    },
    "net": {
     "value": 0,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    }
   },
   "total": {
    "label": "合計",
    "buy": {
-    "value": 472699094024,
+    "value": 442101735567,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    },
    "sell": {
-    "value": 446154850840,
+    "value": 443162626075,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    },
    "net": {
-    "value": 26544243184,
+    "value": -1060890508,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-02"
    }
   }
  },

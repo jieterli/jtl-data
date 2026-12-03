@@ -1,6 +1,6 @@
 {
  "tradeDate": "2026-12-03",
- "generatedAt": "2026-12-03T18:55:17+08:00",
+ "generatedAt": "2026-12-03T21:05:07+08:00",
  "isLatestTradingDayToday": true,
  "taiex": {
   "close": {
@@ -877,21 +877,21 @@
   "investmentTrust": {
    "label": "投信",
    "buy": {
-    "value": 30617731007,
+    "value": 31104333007,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
     "asOf": "2026-12-03"
    },
    "sell": {
-    "value": 21521407616,
+    "value": 21872048326,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
     "asOf": "2026-12-03"
    },
    "net": {
-    "value": 9096323391,
+    "value": 9232284681,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
@@ -901,21 +901,21 @@
   "foreign": {
    "label": "外資及陸資(不含外資自營商)",
    "buy": {
-    "value": 308130869933,
+    "value": 309671789540,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
     "asOf": "2026-12-03"
    },
    "sell": {
-    "value": 271810176458,
+    "value": 275294946065,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
     "asOf": "2026-12-03"
    },
    "net": {
-    "value": 36320693475,
+    "value": 34376843475,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
@@ -949,21 +949,21 @@
   "total": {
    "label": "合計",
    "buy": {
-    "value": 353085885373,
+    "value": 355113406980,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
     "asOf": "2026-12-03"
    },
    "sell": {
-    "value": 300438719715,
+    "value": 304274130032,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
     "asOf": "2026-12-03"
    },
    "net": {
-    "value": 52647165658,
+    "value": 50839276948,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",

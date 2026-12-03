@@ -1,6 +1,6 @@
 {
  "tradeDate": "2026-12-03",
- "generatedAt": "2026-12-03T15:35:06+08:00",
+ "generatedAt": "2026-12-03T18:55:17+08:00",
  "isLatestTradingDayToday": true,
  "taiex": {
   "close": {
@@ -32,21 +32,21 @@
    "asOf": "2026-12-03"
   },
   "tradeValue": {
-   "value": 779894794786,
+   "value": 783412230305,
    "scale": 0,
    "status": "ok",
    "source": "FinMind",
    "asOf": "2026-12-03"
   },
   "tradeVolume": {
-   "value": 10093949570,
+   "value": 10118164570,
    "scale": 0,
    "status": "ok",
    "source": "FinMind",
    "asOf": "2026-12-03"
   },
   "transaction": {
-   "value": 3662305,
+   "value": 3662339,
    "scale": 0,
    "status": "ok",
    "source": "FinMind",
@@ -132,7 +132,7 @@
     "asOf": "2026-12-03"
    },
    "tradeValue": {
-    "value": 57417712495,
+    "value": 58085426165,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",

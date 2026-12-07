@@ -1,6 +1,6 @@
 {
  "tradeDate": "2026-12-07",
- "generatedAt": "2026-12-07T15:35:08+08:00",
+ "generatedAt": "2026-12-07T21:05:07+08:00",
  "isLatestTradingDayToday": true,
  "taiex": {
   "close": {
@@ -32,21 +32,21 @@
    "asOf": "2026-12-07"
   },
   "tradeValue": {
-   "value": 688797353043,
+   "value": 691408209105,
    "scale": 0,
    "status": "ok",
    "source": "FinMind",
    "asOf": "2026-12-07"
   },
   "tradeVolume": {
-   "value": 11184018204,
+   "value": 11237020272,
    "scale": 0,
    "status": "ok",
    "source": "FinMind",
    "asOf": "2026-12-07"
   },
   "transaction": {
-   "value": 4599346,
+   "value": 4599374,
    "scale": 0,
    "status": "ok",
    "source": "FinMind",
@@ -132,7 +132,7 @@
     "asOf": "2026-12-07"
    },
    "tradeValue": {
-    "value": 75105141640,
+    "value": 75308842550,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
@@ -877,21 +877,21 @@
   "investmentTrust": {
    "label": "投信",
    "buy": {
-    "value": 12282369915,
+    "value": 12728009803,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
     "asOf": "2026-12-07"
    },
    "sell": {
-    "value": 19060954260,
+    "value": 19452635400,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
     "asOf": "2026-12-07"
    },
    "net": {
-    "value": -6778584345,
+    "value": -6724625597,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
@@ -901,14 +901,14 @@
   "foreign": {
    "label": "外資及陸資(不含外資自營商)",
    "buy": {
-    "value": 273148592622,
+    "value": 275259960483,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
     "asOf": "2026-12-07"
    },
    "sell": {
-    "value": 283855726983,
+    "value": 285967094844,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
@@ -949,21 +949,21 @@
   "total": {
    "label": "合計",
    "buy": {
-    "value": 294381734828,
+    "value": 296938742577,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
     "asOf": "2026-12-07"
    },
    "sell": {
-    "value": 315113163028,
+    "value": 317616212029,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
     "asOf": "2026-12-07"
    },
    "net": {
-    "value": -20731428200,
+    "value": -20677469452,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",

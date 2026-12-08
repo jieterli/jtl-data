@@ -1,5 +1,4 @@
-{"symbol":"2002A","name":"中鋼特","market":"TWSE","updated":"2026-12-05","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-08-10",37.25,-0.2,15320.0,null,null,null,null,null,null,0.18,37.4,37.25,37.25,37.27434725848564],
+{"symbol":"2002A","name":"中鋼特","market":"TWSE","updated":"2026-12-08","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-08-11",37.25,0.0,9625.0,null,null,null,null,null,null,0.18,37.3,37.25,37.25,37.25361038961039],
 ["2026-08-12",37.25,0.0,53000.0,null,null,null,null,null,null,0.18,37.35,37.2,37.35,37.25],
 ["2026-08-13",37.25,0.0,6175.0,null,null,null,null,null,null,0.18,37.3,37.25,37.3,37.2651012145749],
@@ -78,5 +77,6 @@
 ["2026-12-01",36.65,-0.15,20780.0,null,null,null,null,null,null,0.18,36.95,36.65,36.9,36.78950914340712],
 ["2026-12-02",36.9,0.25,8000.0,null,null,null,null,null,null,null,36.95,36.9,36.9,36.90625],
 ["2026-12-03",36.8,-0.1,8000.0,null,null,null,null,null,null,null,36.9,36.8,36.9,36.875],
-["2026-12-04",36.95,0.15,4258.0,null,null,null,null,null,null,0.18,36.95,36.95,36.95,36.95302959135744]
+["2026-12-04",36.95,0.15,4258.0,null,null,null,null,null,null,0.18,36.95,36.95,36.95,36.95302959135744],
+["2026-12-07",36.9,-0.05,6483.0,null,null,null,null,null,null,0.18,37.0,36.75,37.0,36.861638130495145]
 ]}

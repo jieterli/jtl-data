@@ -1,5 +1,4 @@
-{"symbol":"1538","name":"正峰","market":"TWSE","updated":"2026-12-05","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-08-10",null,null,null,null,null,null,null,0.0,0.0,0.03,null,null,null,null],
+{"symbol":"1538","name":"正峰","market":"TWSE","updated":"2026-12-08","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-08-11",null,null,null,null,null,null,null,0.0,0.0,0.03,null,null,null,null],
 ["2026-08-12",null,null,null,null,null,null,null,0.0,0.0,0.03,null,null,null,null],
 ["2026-08-13",9.2,0.0,2205.0,null,null,null,null,0.0,0.0,0.03,9.2,9.2,9.2,9.14875283446712],
@@ -78,5 +77,6 @@
 ["2026-12-01",5.99,0.18,4404.0,null,null,null,null,0.0,0.0,0.01,5.99,5.7,5.7,5.8848773841961854],
 ["2026-12-02",5.61,-0.38,2539.0,null,null,null,null,null,null,null,5.61,5.53,5.53,5.562426152028357],
 ["2026-12-03",5.9,0.29,3361.0,null,null,null,null,0.0,0.0,null,5.9,5.79,5.79,5.828027372805712],
-["2026-12-04",6.25,0.35,3098.0,null,null,null,null,0.0,0.0,0.01,6.25,6.08,6.08,6.132020658489348]
+["2026-12-04",6.25,0.35,3098.0,null,null,null,null,0.0,0.0,0.01,6.25,6.08,6.08,6.132020658489348],
+["2026-12-07",6.44,0.19,2481.0,null,null,null,null,0.0,0.0,0.01,6.44,6.44,6.44,6.43329302700524]
 ]}

@@ -1,5 +1,4 @@
-{"symbol":"2887F","name":"台新新光戊特二","market":"TWSE","updated":"2026-12-08","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-08-11",45.85,0.05,24282.0,null,null,null,null,null,null,0.1,45.85,45.8,45.8,45.83148010872251],
+{"symbol":"2887F","name":"台新新光戊特二","market":"TWSE","updated":"2026-12-09","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-08-12",45.8,-0.05,26154.0,null,null,null,null,null,null,0.1,45.85,45.8,45.85,45.83826565726084],
 ["2026-08-13",45.8,0.0,18580.0,null,null,null,null,null,null,0.1,45.85,45.8,45.85,45.82120559741658],
 ["2026-08-14",45.75,-0.05,55274.0,null,null,null,null,null,null,0.1,45.8,45.75,45.8,45.75726381300431],
@@ -78,5 +77,6 @@
 ["2026-12-02",44.4,-0.1,15433.0,4000.0,0.0,0.0,4000.0,null,null,null,44.45,44.35,44.35,44.40154214993844],
 ["2026-12-03",44.4,0.0,34132.0,11000.0,0.0,0.0,11000.0,null,null,null,44.5,44.4,44.5,44.42151060588304],
 ["2026-12-04",44.25,-0.15,23340.0,2000.0,0.0,0.0,2000.0,null,null,0.1,44.45,44.25,44.45,44.36011139674379],
-["2026-12-07",44.05,-0.2,37000.0,null,null,null,null,null,null,0.1,44.15,44.0,44.1,44.05810810810811]
+["2026-12-07",44.05,-0.2,37000.0,null,null,null,null,null,null,0.1,44.15,44.0,44.1,44.05810810810811],
+["2026-12-08",44.05,0.0,38940.0,null,null,null,null,null,null,0.1,44.1,44.0,44.0,44.066820749871596]
 ]}

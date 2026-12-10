@@ -1,3 +1,4 @@
-{"symbol":"00422A","name":null,"market":"TWSE","updated":"2026-12-09","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-12-08",null,null,null,null,null,null,null,0.0,0.0,0.0,null,null,null,null]
+{"symbol":"00422A","name":"主動摩根歐洲鑫收","market":"TWSE","updated":"2026-12-10","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
+["2026-12-08",null,null,null,null,null,null,null,0.0,0.0,0.0,null,null,null,null],
+["2026-12-09",10.02,0.0,4559332.0,0,0.0,2423000.0,2423000.0,0.0,0.0,43.88,10.03,10.0,10.0,10.013567119042877]
 ]}

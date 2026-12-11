@@ -1,5 +1,4 @@
-{"symbol":"00682U","name":"期元大美元指數","market":"TWSE","updated":"2026-12-10","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-08-13",null,null,null,null,null,null,null,12.0,0.0,2.18,null,null,null,null],
+{"symbol":"00682U","name":"期元大美元指數","market":"TWSE","updated":"2026-12-11","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-08-14",20.58,0.0,10046.0,0,0.0,0.0,0.0,12.0,0.0,2.18,20.58,20.58,20.58,20.579534142942464],
 ["2026-08-17",null,null,null,null,null,null,null,12.0,0.0,2.18,null,null,null,null],
 ["2026-08-18",20.49,0.0,7003.0,0,0.0,6997.0,6997.0,12.0,0.0,2.18,20.49,20.49,20.49,20.48993288590604],
@@ -78,5 +77,6 @@
 ["2026-12-04",21.71,-0.07,10634.0,0,0.0,263.0,263.0,2.0,0.0,2.18,21.71,21.71,21.71,21.706037239044573],
 ["2026-12-07",21.81,0.1,2273.0,0,0.0,-773.0,-773.0,2.0,0.0,2.18,21.81,21.81,21.81,21.782666080070392],
 ["2026-12-08",null,null,null,0,0.0,-45.0,-45.0,2.0,0.0,2.18,null,null,null,null],
-["2026-12-09",null,null,null,null,null,null,null,2.0,0.0,2.18,null,null,null,null]
+["2026-12-09",null,null,null,null,null,null,null,2.0,0.0,2.18,null,null,null,null],
+["2026-12-10",21.63,0.0,4000.0,0,0.0,4000.0,4000.0,0.0,0.0,2.18,21.63,21.63,21.63,21.63]
 ]}

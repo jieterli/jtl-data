@@ -1,5 +1,4 @@
-{"symbol":"9110","name":"越南控-DR","market":"TWSE","updated":"2026-12-11","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-08-14",3.11,0.03,17000.0,null,null,null,null,null,null,0.04,3.11,3.0,3.0,3.0111764705882353],
+{"symbol":"9110","name":"越南控-DR","market":"TWSE","updated":"2026-12-12","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-08-17",3.05,-0.06,2000.0,null,null,null,null,null,null,0.04,3.05,2.91,2.91,2.98],
 ["2026-08-18",3.05,0.0,3000.0,null,null,null,null,null,null,0.04,3.05,3.04,3.04,3.0433333333333334],
 ["2026-08-19",3.05,0.0,19001.0,null,null,null,null,null,null,0.04,3.05,3.0,3.04,3.021051523604021],
@@ -78,5 +77,6 @@
 ["2026-12-07",2.16,-0.13,132000.0,null,null,null,null,null,null,0.05,2.18,2.07,2.07,2.0799242424242426],
 ["2026-12-08",2.14,-0.02,20061.0,null,null,null,null,null,null,0.05,2.16,2.01,2.01,2.1111609590748217],
 ["2026-12-09",2.14,0.0,6005.0,null,null,null,null,null,null,0.05,2.14,2.05,2.05,2.0882597835137386],
-["2026-12-10",2.13,-0.01,28005.0,null,null,null,null,null,null,0.05,2.14,2.03,2.1,2.1021246206034636]
+["2026-12-10",2.13,-0.01,28005.0,null,null,null,null,null,null,0.05,2.14,2.03,2.1,2.1021246206034636],
+["2026-12-11",2.0,-0.13,38007.0,null,null,null,null,null,null,0.05,2.12,1.99,2.12,2.0336780066829796]
 ]}

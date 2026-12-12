@@ -1,4 +1,5 @@
-{"symbol":"00423A","name":"主動聯博全球高息","market":"TWSE","updated":"2026-12-11","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
+{"symbol":"00423A","name":"主動聯博全球高息","market":"TWSE","updated":"2026-12-12","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-12-09",null,null,null,null,null,null,null,0.0,0.0,0.0,null,null,null,null],
-["2026-12-10",9.98,0.0,2820058.0,0,0.0,90419.0,90419.0,0.0,0.0,55.1,10.03,9.96,10.02,10.003315889247668]
+["2026-12-10",9.98,0.0,2820058.0,0,0.0,90419.0,90419.0,0.0,0.0,55.1,10.03,9.96,10.02,10.003315889247668],
+["2026-12-11",9.71,-0.27,616028.0,0,0.0,-119024.0,-119024.0,0.0,0.0,55.1,9.8,9.68,9.8,9.712870194211952]
 ]}

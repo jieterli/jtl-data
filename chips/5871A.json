@@ -1,5 +1,4 @@
-{"symbol":"5871A","name":"中租-KY甲特","market":"TWSE","updated":"2026-12-11","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-08-14",100.0,0.0,21080.0,null,null,null,null,null,null,1.19,100.0,100.0,100.0,100.0],
+{"symbol":"5871A","name":"中租-KY甲特","market":"TWSE","updated":"2026-12-12","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-08-17",99.9,-0.1,78600.0,null,null,null,null,null,null,1.19,100.0,99.9,100.0,99.94501272264631],
 ["2026-08-18",100.0,0.1,26260.0,null,null,null,null,null,null,1.19,100.0,100.0,100.0,99.99889565879666],
 ["2026-08-19",100.0,0.0,22312.0,4000.0,0.0,0.0,4000.0,null,null,1.19,100.0,100.0,100.0,99.9983865184654],
@@ -78,5 +77,6 @@
 ["2026-12-07",98.2,-0.2,103017.0,-5000.0,-5000.0,0.0,-10000.0,null,null,1.15,98.4,98.2,98.4,98.27767261714087],
 ["2026-12-08",98.3,0.1,82138.0,3000.0,0.0,0.0,3000.0,null,null,1.16,98.6,98.2,98.2,98.34155932698629],
 ["2026-12-09",98.3,0.0,58569.0,null,null,null,null,null,null,1.16,98.4,98.3,98.3,98.35966125424713],
-["2026-12-10",98.4,0.1,37969.0,null,null,null,null,null,null,1.16,98.5,98.4,98.4,98.40253891332402]
+["2026-12-10",98.4,0.1,37969.0,null,null,null,null,null,null,1.16,98.5,98.4,98.4,98.40253891332402],
+["2026-12-11",98.2,-0.2,148497.0,null,null,null,null,null,null,1.16,98.3,98.0,98.3,98.1419220590315]
 ]}

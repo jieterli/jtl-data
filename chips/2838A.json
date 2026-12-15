@@ -1,5 +1,4 @@
-{"symbol":"2838A","name":"聯邦銀甲特","market":"TWSE","updated":"2026-12-12","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-08-17",51.9,0.0,102200.0,null,null,null,null,null,null,0.21,51.9,51.9,51.9,51.90013698630137],
+{"symbol":"2838A","name":"聯邦銀甲特","market":"TWSE","updated":"2026-12-15","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-08-18",51.9,0.0,28000.0,null,null,null,null,null,null,0.21,51.9,51.8,51.8,51.80714285714286],
 ["2026-08-19",51.9,0.0,7060.0,null,null,null,null,null,null,0.21,51.9,51.8,51.8,51.815864022662886],
 ["2026-08-20",51.9,0.0,44045.0,null,null,null,null,null,null,0.21,51.9,51.8,51.8,51.80267907821546],
@@ -78,5 +77,6 @@
 ["2026-12-08",51.9,0.0,27254.0,null,null,null,null,null,null,0.21,52.0,51.7,51.8,51.843912820136495],
 ["2026-12-09",51.9,0.0,34354.0,null,null,null,null,null,null,0.21,51.9,51.6,51.9,51.81757582814228],
 ["2026-12-10",51.9,0.0,34029.0,null,null,null,null,null,null,0.21,51.9,51.9,51.9,51.89996767463046],
-["2026-12-11",51.9,0.0,75400.0,-22000.0,0.0,0.0,-22000.0,null,null,0.2,51.9,51.7,51.8,51.762334217506634]
+["2026-12-11",51.9,0.0,75400.0,-22000.0,0.0,0.0,-22000.0,null,null,0.2,51.9,51.7,51.8,51.762334217506634],
+["2026-12-14",51.9,0.0,2018000.0,-1000.0,0.0,0.0,-1000.0,null,null,0.19,51.9,51.8,51.8,51.800049554013874]
 ]}

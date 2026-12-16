@@ -1,5 +1,4 @@
-{"symbol":"6108","name":"競國","market":"TWSE","updated":"2026-12-16","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-08-19",24.75,1.15,5933400.0,540918.0,0.0,-5927.0,534991.0,1656.0,47.0,6.37,25.8,23.35,23.75,24.88521421107628],
+{"symbol":"6108","name":"競國","market":"TWSE","updated":"2026-12-17","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-08-20",26.0,1.25,9855505.0,1391544.0,0.0,-35.0,1391509.0,1584.0,94.0,7.27,26.6,24.15,25.25,25.772096305567295],
 ["2026-08-21",25.95,-0.05,6326680.0,325805.0,0.0,-42000.0,283805.0,1655.0,80.0,7.48,26.55,24.8,26.55,25.745196058596292],
 ["2026-08-24",23.4,-2.55,3904718.0,-455000.0,0.0,-58000.0,-513000.0,1802.0,244.0,7.19,24.7,23.4,24.7,23.692989865081167],
@@ -78,5 +77,6 @@
 ["2026-12-10",null,null,null,null,null,null,null,3340.0,0.0,12.49,null,null,null,null],
 ["2026-12-11",null,null,null,null,null,null,null,3337.0,0.0,12.49,null,null,null,null],
 ["2026-12-14",null,null,null,null,null,null,null,3336.0,0.0,12.49,null,null,null,null],
-["2026-12-15",null,null,null,null,null,null,null,3334.0,0.0,12.49,null,null,null,null]
+["2026-12-15",null,null,null,null,null,null,null,3334.0,0.0,12.49,null,null,null,null],
+["2026-12-16",null,null,null,null,null,null,null,3328.0,0.0,12.49,null,null,null,null]
 ]}

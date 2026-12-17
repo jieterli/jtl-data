@@ -1,5 +1,4 @@
-{"symbol":"2881A","name":"富邦特","market":"TWSE","updated":"2026-12-17","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-08-20",61.8,0.0,79192.0,null,null,null,null,null,null,0.01,61.8,61.4,61.7,61.531998181634506],
+{"symbol":"2881A","name":"富邦特","market":"TWSE","updated":"2026-12-18","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-08-21",61.9,0.1,65651.0,-1000.0,0.0,0.0,-1000.0,null,null,0.01,62.0,61.8,61.9,61.978781739805946],
 ["2026-08-24",61.9,0.0,12236.0,null,null,null,null,null,null,0.01,61.9,61.7,61.8,61.82306309251389],
 ["2026-08-25",62.0,0.1,40504.0,null,null,null,null,null,null,0.01,62.0,61.8,61.8,61.965287379024296],
@@ -78,5 +77,6 @@
 ["2026-12-11",60.9,-0.2,22257.0,-4000.0,0.0,0.0,-4000.0,null,null,0.01,60.9,60.8,60.9,60.83807341510536],
 ["2026-12-14",60.8,-0.1,31577.0,null,null,null,null,null,null,0.01,60.9,60.7,60.8,60.79070209329576],
 ["2026-12-15",60.8,0.0,58181.0,null,null,null,null,null,null,0.01,60.8,60.6,60.8,60.71916948832093],
-["2026-12-16",60.9,0.1,17623.0,null,null,null,null,null,null,0.01,60.9,60.6,60.7,60.665720932871814]
+["2026-12-16",60.9,0.1,17623.0,null,null,null,null,null,null,0.01,60.9,60.6,60.7,60.665720932871814],
+["2026-12-17",61.0,0.1,7071.0,null,null,null,null,null,null,0.01,61.0,60.9,60.9,60.929571489181164]
 ]}

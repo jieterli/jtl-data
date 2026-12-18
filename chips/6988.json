@@ -1,5 +1,4 @@
-{"symbol":"6988","name":"威力暘-創","market":"TWSE","updated":"2026-12-18","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-08-21",11.8,-0.05,29010.0,-22000.0,0.0,990.0,-21010.0,null,null,3.53,11.95,11.75,11.95,11.800068941744225],
+{"symbol":"6988","name":"威力暘-創","market":"TWSE","updated":"2026-12-19","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-08-24",11.75,-0.05,105423.0,-21000.0,0.0,577.0,-20423.0,null,null,3.49,11.8,11.2,11.8,11.57963632224467],
 ["2026-08-25",11.55,-0.2,71024.0,-34000.0,0.0,3976.0,-30024.0,null,null,3.42,11.6,11.35,11.6,11.479598445595855],
 ["2026-08-26",11.7,0.15,70060.0,-24000.0,0.0,-2060.0,-26060.0,null,null,3.37,11.75,11.35,11.5,11.47573508421353],
@@ -78,5 +77,6 @@
 ["2026-12-14",11.05,0.1,58000.0,0,0.0,-3000.0,-3000.0,null,null,1.8,11.05,10.65,10.95,10.902586206896551],
 ["2026-12-15",null,null,null,null,null,null,null,null,null,1.8,null,null,null,null],
 ["2026-12-16",11.1,0.0,16000.0,1000.0,0.0,-4000.0,-3000.0,null,null,1.81,11.1,10.65,10.65,10.9875],
-["2026-12-17",null,null,null,null,null,null,null,null,null,1.81,null,null,null,null]
+["2026-12-17",null,null,null,null,null,null,null,null,null,1.81,null,null,null,null],
+["2026-12-18",10.95,0.0,29000.0,0,0.0,3000.0,3000.0,null,null,1.81,10.95,10.65,10.85,10.751724137931035]
 ]}

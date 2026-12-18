@@ -1,70 +1,70 @@
 {
- "tradeDate": "2026-12-17",
- "generatedAt": "2026-12-18T02:14:02+08:00",
- "isLatestTradingDayToday": false,
+ "tradeDate": "2026-12-18",
+ "generatedAt": "2026-12-18T22:17:32+08:00",
+ "isLatestTradingDayToday": true,
  "taiex": {
   "close": {
-   "value": 3826723,
+   "value": 3843738,
    "scale": 2,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-17"
+   "asOf": "2026-12-18"
   },
   "open": {
-   "value": 3748785,
+   "value": 3903044,
    "scale": 2,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-17"
+   "asOf": "2026-12-18"
   },
   "high": {
-   "value": 3841145,
+   "value": 3940904,
    "scale": 2,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-17"
+   "asOf": "2026-12-18"
   },
   "low": {
-   "value": 3748785,
+   "value": 3813129,
    "scale": 2,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-17"
+   "asOf": "2026-12-18"
   },
   "tradeValue": {
-   "value": 764865442642,
+   "value": 1059704025774,
    "scale": 0,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-17"
+   "asOf": "2026-12-18"
   },
   "tradeVolume": {
-   "value": 10547114614,
+   "value": 12910292120,
    "scale": 0,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-17"
+   "asOf": "2026-12-18"
   },
   "transaction": {
-   "value": 3655821,
+   "value": 4499221,
    "scale": 0,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-17"
+   "asOf": "2026-12-18"
   },
   "change": {
-   "value": 140071,
+   "value": 17015,
    "scale": 2,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-17"
+   "asOf": "2026-12-18"
   },
   "changePct": {
-   "value": 380,
+   "value": 44,
    "scale": 2,
    "status": "ok",
    "source": "FinMind",
-   "asOf": "2026-12-17"
+   "asOf": "2026-12-18"
   }
  },
  "breadth": {
@@ -74,7 +74,7 @@
    "status": "unavailable",
    "source": "TWSE",
    "asOf": "2026-06-05",
-   "note": "開放版停在 2026-06-05,非 2026-12-17"
+   "note": "開放版停在 2026-06-05,非 2026-12-18"
   },
   "declines": {
    "value": null,
@@ -82,7 +82,7 @@
    "status": "unavailable",
    "source": "TWSE",
    "asOf": "2026-06-05",
-   "note": "開放版停在 2026-06-05,非 2026-12-17"
+   "note": "開放版停在 2026-06-05,非 2026-12-18"
   },
   "unchanged": {
    "value": null,
@@ -90,53 +90,53 @@
    "status": "unavailable",
    "source": "TWSE",
    "asOf": "2026-06-05",
-   "note": "開放版停在 2026-06-05,非 2026-12-17"
+   "note": "開放版停在 2026-06-05,非 2026-12-18"
   }
  },
  "heavyweights": {
   "2330": {
    "name": "台積電",
    "close": {
-    "value": 209000,
+    "value": 212500,
     "scale": 2,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "change": {
-    "value": 7000,
+    "value": 3500,
     "scale": 2,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "open": {
-    "value": 208000,
+    "value": 215500,
     "scale": 2,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "high": {
+    "value": 216500,
+    "scale": 2,
+    "status": "ok",
+    "source": "FinMind",
+    "asOf": "2026-12-18"
+   },
+   "low": {
     "value": 210500,
     "scale": 2,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
-   },
-   "low": {
-    "value": 206000,
-    "scale": 2,
-    "status": "ok",
-    "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "tradeValue": {
-    "value": 71009412831,
+    "value": 115684916275,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    }
   }
  },
@@ -146,780 +146,780 @@
     "name": "水泥窯製類指數",
     "aggregate": true,
     "close": {
-     "value": 57168,
+     "value": 59041,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": -32,
+     "value": 328,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "塑膠化工類指數",
     "aggregate": true,
     "close": {
-     "value": 97354,
+     "value": 103095,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 261,
+     "value": 590,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "機電類指數",
     "aggregate": true,
     "close": {
-     "value": 1259289,
+     "value": 1310275,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 251,
+     "value": 405,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "水泥類指數",
     "aggregate": false,
     "close": {
-     "value": 11318,
+     "value": 11342,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 14,
+     "value": 21,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "食品類指數",
     "aggregate": false,
     "close": {
-     "value": 188527,
+     "value": 187331,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": -84,
+     "value": -63,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "塑膠類指數",
     "aggregate": false,
     "close": {
-     "value": 32283,
+     "value": 34833,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 381,
+     "value": 790,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "紡織纖維類指數",
     "aggregate": false,
     "close": {
-     "value": 47040,
+     "value": 47895,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 157,
+     "value": 182,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "電機機械類指數",
     "aggregate": false,
     "close": {
-     "value": 41954,
+     "value": 44551,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 384,
+     "value": 619,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "電器電纜類指數",
     "aggregate": false,
     "close": {
-     "value": 8282,
+     "value": 8516,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 258,
+     "value": 283,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "化學生技醫療類指數",
     "aggregate": true,
     "close": {
-     "value": 14325,
+     "value": 14841,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 114,
+     "value": 360,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "化學類指數",
     "aggregate": false,
     "close": {
-     "value": 14356,
+     "value": 14728,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 178,
+     "value": 259,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "生技醫療類指數",
     "aggregate": false,
     "close": {
-     "value": 8590,
+     "value": 8930,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 93,
+     "value": 396,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "玻璃陶瓷類指數",
     "aggregate": false,
     "close": {
-     "value": 12433,
+     "value": 13578,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": -121,
+     "value": 921,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "造紙類指數",
     "aggregate": false,
     "close": {
-     "value": 22306,
+     "value": 22322,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 4,
+     "value": 7,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "鋼鐵類指數",
     "aggregate": false,
     "close": {
-     "value": 10950,
+     "value": 11162,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 30,
+     "value": 194,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "橡膠類指數",
     "aggregate": false,
     "close": {
-     "value": 16638,
+     "value": 16605,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 15,
+     "value": -20,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "汽車類指數",
     "aggregate": false,
     "close": {
-     "value": 26965,
+     "value": 27389,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 122,
+     "value": 157,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "電子工業類指數",
     "aggregate": true,
     "close": {
-     "value": 228916,
+     "value": 238120,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 249,
+     "value": 402,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "半導體類指數",
     "aggregate": false,
     "close": {
-     "value": 125849,
+     "value": 130510,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 193,
+     "value": 370,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "電腦及週邊設備類指數",
     "aggregate": false,
     "close": {
-     "value": 34848,
+     "value": 36398,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 451,
+     "value": 445,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "光電類指數",
     "aggregate": false,
     "close": {
-     "value": 5244,
+     "value": 5454,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 455,
+     "value": 400,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "通信網路類指數",
     "aggregate": false,
     "close": {
-     "value": 23349,
+     "value": 23827,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 215,
+     "value": 205,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "電子零組件類指數",
     "aggregate": false,
     "close": {
-     "value": 56486,
+     "value": 60508,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 479,
+     "value": 712,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "電子通路類指數",
     "aggregate": false,
     "close": {
-     "value": 29398,
+     "value": 30323,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 471,
+     "value": 315,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "資訊服務類指數",
     "aggregate": false,
     "close": {
-     "value": 25907,
+     "value": 27016,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": -13,
+     "value": 428,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "其他電子類指數",
     "aggregate": false,
     "close": {
-     "value": 20644,
+     "value": 21281,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 245,
+     "value": 309,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "建材營造類指數",
     "aggregate": false,
     "close": {
-     "value": 41188,
+     "value": 41381,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": -24,
+     "value": 47,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "航運類指數",
     "aggregate": false,
     "close": {
-     "value": 19887,
+     "value": 20549,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": -100,
+     "value": 333,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "觀光餐旅類指數",
     "aggregate": false,
     "close": {
-     "value": 9052,
+     "value": 9121,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": -53,
+     "value": 76,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "金融保險類指數",
     "aggregate": false,
     "close": {
-     "value": 291188,
+     "value": 297107,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 30,
+     "value": 203,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "貿易百貨類指數",
     "aggregate": false,
     "close": {
-     "value": 21168,
+     "value": 21086,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": -77,
+     "value": -39,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "油電燃氣類指數",
     "aggregate": false,
     "close": {
-     "value": 9538,
+     "value": 10073,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": -61,
+     "value": 561,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "綠能環保類指數",
     "aggregate": false,
     "close": {
-     "value": 8876,
+     "value": 9239,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 254,
+     "value": 409,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "數位雲端類指數",
     "aggregate": false,
     "close": {
-     "value": 3715,
+     "value": 3983,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 156,
+     "value": 721,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "運動休閒類指數",
     "aggregate": false,
     "close": {
-     "value": 4822,
+     "value": 5001,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": -64,
+     "value": 371,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "居家生活類指數",
     "aggregate": false,
     "close": {
-     "value": 9077,
+     "value": 9329,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 233,
+     "value": 278,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    },
    {
     "name": "其他類指數",
     "aggregate": false,
     "close": {
-     "value": 24714,
+     "value": 24826,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     },
     "changePct": {
-     "value": 6,
+     "value": 45,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-17"
     }
    }
   ],
   "topGainers": [
-   "電子零組件類指數",
-   "電子通路類指數",
-   "光電類指數",
-   "電腦及週邊設備類指數"
+   "玻璃陶瓷類指數",
+   "塑膠類指數",
+   "數位雲端類指數",
+   "電子零組件類指數"
   ],
   "topLosers": [
-   "玻璃陶瓷類指數",
-   "航運類指數",
-   "食品類指數"
+   "食品類指數",
+   "貿易百貨類指數",
+   "橡膠類指數"
   ],
   "status": "ok",
   "source": "TWSE",
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "staleVsTradeDate": true
  },
  "institutional": {
   "dealerSelf": {
    "label": "自營商(自行買賣)",
    "buy": {
-    "value": 6956469609,
+    "value": 11710520799,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "sell": {
-    "value": 3221168365,
+    "value": 8772269976,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "net": {
-    "value": 3735301244,
+    "value": 2938250823,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    }
   },
   "dealerHedging": {
    "label": "自營商(避險)",
    "buy": {
-    "value": 4087989207,
+    "value": 2444210480,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "sell": {
-    "value": 2129044640,
+    "value": 3601108875,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "net": {
-    "value": 1958944567,
+    "value": -1156898395,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    }
   },
   "investmentTrust": {
    "label": "投信",
    "buy": {
-    "value": 41263121526,
+    "value": 77017785288,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "sell": {
-    "value": 21750726827,
+    "value": 78100257823,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "net": {
-    "value": 19512394699,
+    "value": -1082472535,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    }
   },
   "foreign": {
    "label": "外資及陸資(不含外資自營商)",
    "buy": {
-    "value": 296712427862,
+    "value": 488326664632,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "sell": {
-    "value": 306334584307,
+    "value": 467555806425,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "net": {
-    "value": -9622156445,
+    "value": 20770858207,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    }
   },
   "foreignDealer": {
@@ -929,45 +929,45 @@
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "sell": {
     "value": 0,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "net": {
     "value": 0,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    }
   },
   "total": {
    "label": "合計",
    "buy": {
-    "value": 349020008204,
+    "value": 579499181199,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "sell": {
-    "value": 333435524139,
+    "value": 558029443099,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "net": {
-    "value": 15584484065,
+    "value": 21469738100,
     "scale": 0,
     "status": "ok",
     "source": "FinMind",
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    }
   }
  },

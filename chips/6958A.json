@@ -1,5 +1,4 @@
-{"symbol":"6958A","name":"日盛台駿甲特","market":"TWSE","updated":"2026-12-19","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-08-24",20.1,0.0,17081.0,null,null,null,null,null,null,0.28,20.1,20.05,20.1,20.08289912768573],
+{"symbol":"6958A","name":"日盛台駿甲特","market":"TWSE","updated":"2026-12-22","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-08-25",20.05,-0.05,6000.0,null,null,null,null,null,null,0.28,20.1,20.0,20.1,20.05],
 ["2026-08-26",20.1,0.05,15060.0,null,null,null,null,null,null,0.28,20.1,20.1,20.1,20.100199203187252],
 ["2026-08-27",20.05,-0.05,9010.0,null,null,null,null,null,null,0.28,20.1,20.0,20.0,20.027968923418424],
@@ -78,5 +77,6 @@
 ["2026-12-15",19.7,0.0,6085.0,null,null,null,null,null,null,0.27,19.8,19.7,19.8,19.73278553820871],
 ["2026-12-16",null,null,null,null,null,null,null,null,null,0.27,null,null,null,null],
 ["2026-12-17",19.8,0.0,3000.0,null,null,null,null,null,null,0.27,19.95,19.8,19.95,19.883333333333333],
-["2026-12-18",null,null,null,null,null,null,null,null,null,0.27,null,null,null,null]
+["2026-12-18",null,null,null,null,null,null,null,null,null,0.27,null,null,null,null],
+["2026-12-21",20.3,0.0,1000.0,null,null,null,null,null,null,0.27,20.3,20.3,20.3,20.3]
 ]}

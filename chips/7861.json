@@ -1,5 +1,6 @@
-{"symbol":"7861","name":"貝爾威勒","market":"TWSE","updated":"2026-12-22","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
+{"symbol":"7861","name":"貝爾威勒","market":"TWSE","updated":"2026-12-23","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-12-17",null,null,null,null,null,null,null,null,null,0.0,null,null,null,null],
 ["2026-12-18",465.5,0.0,2353829.0,-74665.0,0.0,0.0,-74665.0,null,null,0.24,470.0,435.0,451.0,454.65074650707425],
-["2026-12-21",442.0,-23.5,835194.0,34243.0,0.0,0.0,34243.0,null,null,0.29,465.5,442.0,462.0,452.8187606711734]
+["2026-12-21",442.0,-23.5,835194.0,34243.0,0.0,0.0,34243.0,null,null,0.29,465.5,442.0,462.0,452.8187606711734],
+["2026-12-22",453.5,11.5,591385.0,79979.0,0.0,0.0,79979.0,null,null,0.4,462.5,426.0,442.0,448.68254690261]
 ]}

@@ -1,5 +1,4 @@
-{"symbol":"9941A","name":"裕融甲特","market":"TWSE","updated":"2026-12-24","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-08-27",51.3,0.1,8000.0,null,null,null,null,null,null,0.0,51.3,51.2,51.2,51.2625],
+{"symbol":"9941A","name":"裕融甲特","market":"TWSE","updated":"2026-12-25","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-08-28",51.3,0.0,22901.0,null,null,null,null,null,null,0.0,51.3,51.3,51.3,51.298502248810095],
 ["2026-08-31",51.4,0.1,27329.0,null,null,null,null,null,null,0.0,51.5,51.3,51.5,51.42947052581507],
 ["2026-09-01",49.05,0.0,124939.0,-1000.0,0.0,0.0,-1000.0,null,null,0.0,49.25,48.95,49.25,49.06245447778516],
@@ -78,5 +77,6 @@
 ["2026-12-18",47.55,0.0,8000.0,null,null,null,null,null,null,0.01,47.55,47.55,47.55,47.55],
 ["2026-12-21",null,null,null,null,null,null,null,null,null,0.01,null,null,null,null],
 ["2026-12-22",null,null,null,null,null,null,null,null,null,0.01,null,null,null,null],
-["2026-12-23",null,null,null,null,null,null,null,null,null,0.01,null,null,null,null]
+["2026-12-23",null,null,null,null,null,null,null,null,null,0.01,null,null,null,null],
+["2026-12-24",47.6,0.0,1031.0,null,null,null,null,null,null,0.01,47.6,47.6,47.6,47.60523763336566]
 ]}

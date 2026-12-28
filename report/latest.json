@@ -1,6 +1,6 @@
 {
  "tradeDate": "2026-12-28",
- "generatedAt": "2026-12-29T02:04:38+08:00",
+ "generatedAt": "2026-12-29T07:13:16+08:00",
  "isLatestTradingDayToday": false,
  "taiex": {
   "close": {
@@ -146,684 +146,684 @@
     "name": "水泥窯製類指數",
     "aggregate": true,
     "close": {
-     "value": 57237,
+     "value": 56992,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 132,
+     "value": -43,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "塑膠化工類指數",
     "aggregate": true,
     "close": {
-     "value": 99905,
+     "value": 98334,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 58,
+     "value": -157,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "機電類指數",
     "aggregate": true,
     "close": {
-     "value": 1301682,
+     "value": 1298461,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 240,
+     "value": -25,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "水泥類指數",
     "aggregate": false,
     "close": {
-     "value": 11676,
+     "value": 11633,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 193,
+     "value": -37,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "食品類指數",
     "aggregate": false,
     "close": {
-     "value": 189691,
+     "value": 189448,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 3,
+     "value": -13,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "塑膠類指數",
     "aggregate": false,
     "close": {
-     "value": 31697,
+     "value": 31258,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 47,
+     "value": -138,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "紡織纖維類指數",
     "aggregate": false,
     "close": {
-     "value": 48363,
+     "value": 47882,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 28,
+     "value": -99,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "電機機械類指數",
     "aggregate": false,
     "close": {
-     "value": 46141,
+     "value": 45509,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 189,
+     "value": -137,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "電器電纜類指數",
     "aggregate": false,
     "close": {
-     "value": 8577,
+     "value": 8433,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 81,
+     "value": -168,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "化學生技醫療類指數",
     "aggregate": true,
     "close": {
-     "value": 15644,
+     "value": 15395,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 29,
+     "value": -159,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "化學類指數",
     "aggregate": false,
     "close": {
-     "value": 14657,
+     "value": 14491,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 88,
+     "value": -113,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "生技醫療類指數",
     "aggregate": false,
     "close": {
-     "value": 9594,
+     "value": 9427,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 10,
+     "value": -174,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "玻璃陶瓷類指數",
     "aggregate": false,
     "close": {
-     "value": 11718,
+     "value": 11653,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 4,
+     "value": -55,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "造紙類指數",
     "aggregate": false,
     "close": {
-     "value": 22404,
+     "value": 22326,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 56,
+     "value": -35,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "鋼鐵類指數",
     "aggregate": false,
     "close": {
-     "value": 11282,
+     "value": 11197,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 13,
+     "value": -75,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "橡膠類指數",
     "aggregate": false,
     "close": {
-     "value": 17203,
+     "value": 16577,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 462,
+     "value": -364,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "汽車類指數",
     "aggregate": false,
     "close": {
-     "value": 27941,
+     "value": 27906,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 37,
+     "value": -13,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "電子工業類指數",
     "aggregate": true,
     "close": {
-     "value": 236402,
+     "value": 235866,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 242,
+     "value": -23,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "半導體類指數",
     "aggregate": false,
     "close": {
-     "value": 130613,
+     "value": 130171,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 217,
+     "value": -34,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "電腦及週邊設備類指數",
     "aggregate": false,
     "close": {
-     "value": 37727,
+     "value": 37683,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 350,
+     "value": -12,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "光電類指數",
     "aggregate": false,
     "close": {
-     "value": 5139,
+     "value": 5189,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 21,
+     "value": 97,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "通信網路類指數",
     "aggregate": false,
     "close": {
-     "value": 23047,
+     "value": 23079,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 152,
+     "value": 14,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "電子零組件類指數",
     "aggregate": false,
     "close": {
-     "value": 55395,
+     "value": 55544,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 415,
+     "value": 27,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "電子通路類指數",
     "aggregate": false,
     "close": {
-     "value": 32253,
+     "value": 32761,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 462,
+     "value": 158,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "資訊服務類指數",
     "aggregate": false,
     "close": {
-     "value": 29609,
+     "value": 28147,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": -148,
+     "value": -494,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "其他電子類指數",
     "aggregate": false,
     "close": {
-     "value": 21505,
+     "value": 21373,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 227,
+     "value": -61,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "建材營造類指數",
     "aggregate": false,
     "close": {
-     "value": 43228,
+     "value": 42868,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 96,
+     "value": -83,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "航運類指數",
     "aggregate": false,
     "close": {
-     "value": 20887,
+     "value": 20787,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": null,
+     "value": -48,
      "scale": 2,
-     "status": "pending",
+     "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "觀光餐旅類指數",
     "aggregate": false,
     "close": {
-     "value": 9218,
+     "value": 9160,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 39,
+     "value": -63,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "金融保險類指數",
     "aggregate": false,
     "close": {
-     "value": 294092,
+     "value": 289721,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 83,
+     "value": -149,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "貿易百貨類指數",
     "aggregate": false,
     "close": {
-     "value": 21272,
+     "value": 21193,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 67,
+     "value": -37,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "油電燃氣類指數",
     "aggregate": false,
     "close": {
-     "value": 10374,
+     "value": 9994,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 196,
+     "value": -366,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "綠能環保類指數",
     "aggregate": false,
     "close": {
-     "value": 9365,
+     "value": 9418,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 72,
+     "value": 57,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "數位雲端類指數",
     "aggregate": false,
     "close": {
-     "value": 4296,
+     "value": 4076,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": -21,
+     "value": -512,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "運動休閒類指數",
     "aggregate": false,
     "close": {
-     "value": 5153,
+     "value": 5124,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 17,
+     "value": -56,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "居家生活類指數",
     "aggregate": false,
     "close": {
-     "value": 9641,
+     "value": 9549,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 179,
+     "value": -95,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    },
    {
     "name": "其他類指數",
     "aggregate": false,
     "close": {
-     "value": 25433,
+     "value": 25231,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     },
     "changePct": {
-     "value": 58,
+     "value": -79,
      "scale": 2,
      "status": "ok",
      "source": "TWSE",
-     "asOf": "2026-12-24"
+     "asOf": "2026-12-28"
     }
    }
   ],
   "topGainers": [
-   "橡膠類指數",
    "電子通路類指數",
-   "電子零組件類指數",
-   "電腦及週邊設備類指數"
+   "光電類指數",
+   "綠能環保類指數",
+   "電子零組件類指數"
   ],
   "topLosers": [
-   "資訊服務類指數",
    "數位雲端類指數",
-   "食品類指數"
+   "資訊服務類指數",
+   "油電燃氣類指數"
   ],
   "status": "ok",
   "source": "TWSE",
-  "asOf": "2026-12-24",
-  "staleVsTradeDate": true
+  "asOf": "2026-12-28",
+  "staleVsTradeDate": false
  },
  "institutional": {
   "dealerSelf": {

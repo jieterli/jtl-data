@@ -1,3 +1,4 @@
-{"symbol":"00993B","name":"匯理A級公司債","market":"TPEx","updated":"2026-12-29","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-12-28",9.87,0.02,1429826.0,0.0,0.0,-793726.0,-793726.0,900.0,0.0,null,9.87,9.86,9.86,9.86]
+{"symbol":"00993B","name":"匯理A級公司債","market":"TPEx","updated":"2026-12-31","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
+["2026-12-28",9.87,0.02,1429826.0,0.0,0.0,-793726.0,-793726.0,900.0,0.0,null,9.87,9.86,9.86,9.86],
+["2026-12-30",9.79,0.0,427300.0,0.0,0.0,67700.0,67700.0,900.0,0.0,null,9.81,9.79,9.8,9.8]
 ]}

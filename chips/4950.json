@@ -1,4 +1,4 @@
-{"symbol":"4950","name":"金耘國際","market":"TPEx","updated":"2026-12-29","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
+{"symbol":"4950","name":"金耘國際","market":"TPEx","updated":"2026-12-31","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-09-04",16.0,-0.3,26410.0,0.0,0.0,667.0,667.0,null,null,0.07,16.0,16.0,16.0,16.0],
 ["2026-09-07",null,null,null,null,null,null,null,null,null,0.07,null,null,null,null],
 ["2026-09-08",15.85,-0.15,10002.0,null,null,null,null,null,null,0.07,16.0,15.8,16.0,15.92],
@@ -25,5 +25,6 @@
 ["2026-10-13",15.55,-0.3,14587.0,1000.0,0.0,0.0,1000.0,null,null,0.06,15.6,15.55,15.6,15.58],
 ["2026-10-14",15.55,0.0,15534.0,null,null,null,null,null,null,0.06,15.75,15.55,15.75,15.58],
 ["2026-10-15",15.5,-0.05,4859.0,null,null,null,null,null,null,0.06,15.55,15.5,15.55,15.51],
-["2026-12-28",17.0,-0.5,6826.0,null,null,null,null,106.0,0.0,0.05,17.7,17.0,17.7,17.37]
+["2026-12-28",17.0,-0.5,6826.0,null,null,null,null,106.0,0.0,0.05,17.7,17.0,17.7,17.37],
+["2026-12-30",17.5,0.5,34486.0,-15000.0,0.0,0.0,-15000.0,108.0,0.0,0.02,17.5,17.0,17.0,17.3]
 ]}

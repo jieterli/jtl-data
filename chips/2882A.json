@@ -1,5 +1,4 @@
-{"symbol":"2882A","name":"國泰特","market":"TWSE","updated":"2026-12-30","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-09-01",60.4,0.0,75119.0,null,null,null,null,null,null,0.02,60.4,60.4,60.4,60.39607822255355],
+{"symbol":"2882A","name":"國泰特","market":"TWSE","updated":"2026-12-31","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-09-02",60.3,-0.1,304843.0,null,null,null,null,null,null,0.02,60.4,60.0,60.4,60.1404165422857],
 ["2026-09-03",60.3,0.0,20591.0,null,null,null,null,null,null,0.02,60.3,60.2,60.2,60.267981156816084],
 ["2026-09-04",60.3,0.0,58405.0,null,null,null,null,null,null,0.02,60.3,60.2,60.2,60.24735895899324],
@@ -78,5 +77,6 @@
 ["2026-12-23",59.7,-0.1,24000.0,null,null,null,null,null,null,0.03,59.8,59.7,59.8,59.7125],
 ["2026-12-24",59.7,0.0,38113.0,null,null,null,null,null,null,0.03,59.7,59.7,59.7,59.700259753889746],
 ["2026-12-28",59.7,0.0,17118.0,null,null,null,null,null,null,0.03,59.7,59.7,59.7,59.699263932702415],
-["2026-12-29",59.7,0.0,56249.0,null,null,null,null,null,null,0.03,59.7,59.6,59.6,59.67330974772885]
+["2026-12-29",59.7,0.0,56249.0,null,null,null,null,null,null,0.03,59.7,59.6,59.6,59.67330974772885],
+["2026-12-30",59.7,0.0,3181.0,null,null,null,null,null,null,0.03,59.7,59.7,59.7,59.69977994341402]
 ]}

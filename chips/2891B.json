@@ -1,5 +1,4 @@
-{"symbol":"2891B","name":"中信金乙特","market":"TWSE","updated":"2026-12-31","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
-["2026-09-02",62.0,-0.1,7347.0,null,null,null,null,null,null,0.01,62.1,62.0,62.1,61.96719749557643],
+{"symbol":"2891B","name":"中信金乙特","market":"TWSE","updated":"2027-01-01","fields":["date","close","change","volume","foreign_net","trust_net","dealer_net","total_net","margin_bal","short_bal","foreign_pct","high","low","open","avg"],"days":[
 ["2026-09-03",62.0,0.0,2352.0,null,null,null,null,null,null,0.01,62.0,62.0,62.0,61.92857142857143],
 ["2026-09-04",62.0,0.0,13635.0,0,0.0,1000.0,1000.0,null,null,0.01,62.0,61.6,62.0,61.676274294096075],
 ["2026-09-07",62.0,0.0,9402.0,null,null,null,null,null,null,0.01,62.0,62.0,62.0,61.98106785790257],
@@ -78,5 +77,6 @@
 ["2026-12-24",61.9,0.0,6544.0,-1000.0,0.0,2000.0,1000.0,null,null,0.01,61.9,61.4,61.8,61.65861858190709],
 ["2026-12-28",null,null,null,null,null,null,null,null,null,0.01,null,null,null,null],
 ["2026-12-29",null,null,null,null,null,null,null,null,null,0.01,null,null,null,null],
-["2026-12-30",null,null,null,null,null,null,null,null,null,0.01,null,null,null,null]
+["2026-12-30",null,null,null,null,null,null,null,null,null,0.01,null,null,null,null],
+["2026-12-31",61.2,0.0,40602.0,4000.0,0.0,1000.0,5000.0,null,null,0.01,61.7,61.1,61.2,61.17903058962613]
 ]}

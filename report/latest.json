@@ -1,6 +1,6 @@
 {
  "tradeDate": "2026-12-31",
- "generatedAt": "2027-01-01T15:35:06+08:00",
+ "generatedAt": "2027-01-02T01:02:50+08:00",
  "isLatestTradingDayToday": false,
  "taiex": {
   "close": {
@@ -974,11 +974,6 @@
  "holidays": {
   "items": [
    {
-    "date": "2027-01-01",
-    "name": "中華民國開國紀念日",
-    "weekday": "五"
-   },
-   {
     "date": "2027-02-02",
     "name": "市場無交易，僅辦理結算交割作業。",
     "weekday": "二"
@@ -1002,11 +997,16 @@
     "date": "2027-02-06",
     "name": "農曆除夕及春節",
     "weekday": "六"
+   },
+   {
+    "date": "2027-02-07",
+    "name": "農曆除夕及春節",
+    "weekday": "日"
    }
   ],
   "status": "ok",
   "source": "TWSE",
-  "asOf": "2027-01-01"
+  "asOf": "2027-01-02"
  },
  "attribution": "資料來源:臺灣證券交易所(開放資料)、FinMind",
  "disclaimer": "本頁僅彙整臺灣證券交易所公開資料,不提供任何投資建議。"

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:31:01+00:00",
+  "updated_at": "2027-01-02T05:29:07+00:00",
   "source": "FinMind TaiwanStockDividend(歷史與金額) + TWSE TWT48U 除權除息預告表(未來除息日權威來源) + TWSE holidaySchedule(最後買進日)",
   "schema_version": 2,
   "pre_announced_merged": 14,
@@ -58,8 +58,6 @@
     "2440",
     "2646",
     "3043",
-    "3231",
-    "3257",
     "3266",
     "3296",
     "3305",
@@ -75,6 +73,8 @@
     "3406",
     "3413",
     "3416",
+    "3419",
+    "3432",
     "3593",
     "3686",
     "4108",
@@ -296,6 +296,7 @@
     "009824",
     "009825",
     "00989A",
+    "6231",
     "6233",
     "6242",
     "6245",
@@ -311,8 +312,7 @@
     "6284",
     "6290",
     "6291",
-    "6292",
-    "6294"
+    "6292"
   ],
   "stocks": {
     "2884": {
@@ -77069,11 +77069,313 @@
     },
     "3231": {
       "name": "緯創",
-      "events": []
+      "events": [
+        {
+          "ex_date": "2012-07-27",
+          "pay_date": null,
+          "cash_dividend": 2.2,
+          "stock_dividend": 0.5,
+          "fiscal_year": "100",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2012-07-26"
+        },
+        {
+          "ex_date": "2013-08-01",
+          "pay_date": null,
+          "cash_dividend": 1.5,
+          "stock_dividend": 0.5,
+          "fiscal_year": "101",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2013-07-31"
+        },
+        {
+          "ex_date": "2014-07-29",
+          "pay_date": "2014-08-19",
+          "cash_dividend": 1.802374,
+          "stock_dividend": 0.200264,
+          "fiscal_year": "102",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2014-07-28"
+        },
+        {
+          "ex_date": "2015-08-06",
+          "pay_date": "2015-08-28",
+          "cash_dividend": 1.229897,
+          "stock_dividend": 0.307474,
+          "fiscal_year": "103",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2015-08-05"
+        },
+        {
+          "ex_date": "2016-08-09",
+          "pay_date": "2016-08-31",
+          "cash_dividend": 1.196533,
+          "stock_dividend": 0.299133,
+          "fiscal_year": "104",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2016-08-08"
+        },
+        {
+          "ex_date": "2017-08-02",
+          "pay_date": "2017-08-25",
+          "cash_dividend": 1.184336,
+          "stock_dividend": 0.296084,
+          "fiscal_year": "105",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2017-08-01"
+        },
+        {
+          "ex_date": "2018-08-01",
+          "pay_date": "2018-08-24",
+          "cash_dividend": 1.169163,
+          "stock_dividend": 0.292291,
+          "fiscal_year": "106",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2018-07-31"
+        },
+        {
+          "ex_date": "2019-07-22",
+          "pay_date": "2019-08-14",
+          "cash_dividend": 1.487933,
+          "stock_dividend": 0.0,
+          "fiscal_year": "107",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2019-07-19"
+        },
+        {
+          "ex_date": "2020-07-07",
+          "pay_date": "2020-07-31",
+          "cash_dividend": 2.042252,
+          "stock_dividend": 0.0,
+          "fiscal_year": "108",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2020-07-06"
+        },
+        {
+          "ex_date": "2021-07-21",
+          "pay_date": "2021-08-11",
+          "cash_dividend": 2.2,
+          "stock_dividend": 0.0,
+          "fiscal_year": "109",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2021-07-20"
+        },
+        {
+          "ex_date": "2022-07-06",
+          "pay_date": "2022-07-29",
+          "cash_dividend": 2.200116,
+          "stock_dividend": 0.0,
+          "fiscal_year": "110",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2022-07-05"
+        },
+        {
+          "ex_date": "2023-07-05",
+          "pay_date": "2023-07-28",
+          "cash_dividend": 2.598721,
+          "stock_dividend": 0.0,
+          "fiscal_year": "111",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2023-07-04"
+        },
+        {
+          "ex_date": "2024-06-25",
+          "pay_date": "2024-07-19",
+          "cash_dividend": 2.599053,
+          "stock_dividend": 0.0,
+          "fiscal_year": "112",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2024-06-24"
+        },
+        {
+          "ex_date": "2025-06-03",
+          "pay_date": "2025-06-27",
+          "cash_dividend": 3.799274,
+          "stock_dividend": 0.0,
+          "fiscal_year": "113",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2025-06-02"
+        },
+        {
+          "ex_date": "2026-07-08",
+          "pay_date": "2026-08-06",
+          "cash_dividend": 5.500623,
+          "stock_dividend": 0.0,
+          "fiscal_year": "114",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2026-07-07"
+        }
+      ]
     },
     "3257": {
       "name": "虹冠電",
-      "events": []
+      "events": [
+        {
+          "ex_date": "2012-07-03",
+          "pay_date": null,
+          "cash_dividend": 1.57,
+          "stock_dividend": 0.0,
+          "fiscal_year": "100",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2012-07-02"
+        },
+        {
+          "ex_date": "2013-07-18",
+          "pay_date": null,
+          "cash_dividend": 1.5,
+          "stock_dividend": 0.6,
+          "fiscal_year": "101",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2013-07-17"
+        },
+        {
+          "ex_date": "2014-08-26",
+          "pay_date": "2014-09-25",
+          "cash_dividend": 2.5,
+          "stock_dividend": 0.6,
+          "fiscal_year": "102",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2014-08-25"
+        },
+        {
+          "ex_date": "2015-08-26",
+          "pay_date": "2015-09-25",
+          "cash_dividend": 2.75,
+          "stock_dividend": 0.85,
+          "fiscal_year": "103",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2015-08-25"
+        },
+        {
+          "ex_date": "2016-08-26",
+          "pay_date": "2016-09-30",
+          "cash_dividend": 0.65,
+          "stock_dividend": 0.85,
+          "fiscal_year": "104",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2016-08-25"
+        },
+        {
+          "ex_date": "2017-08-21",
+          "pay_date": "2017-09-20",
+          "cash_dividend": 0.65,
+          "stock_dividend": 0.65,
+          "fiscal_year": "105",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2017-08-18"
+        },
+        {
+          "ex_date": "2018-08-30",
+          "pay_date": "2018-09-28",
+          "cash_dividend": 0.5,
+          "stock_dividend": 0.0,
+          "fiscal_year": "106",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2018-08-29"
+        },
+        {
+          "ex_date": "2019-08-20",
+          "pay_date": "2019-09-16",
+          "cash_dividend": 4.0,
+          "stock_dividend": 0.0,
+          "fiscal_year": "107",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2019-08-19"
+        },
+        {
+          "ex_date": "2020-07-21",
+          "pay_date": "2020-08-18",
+          "cash_dividend": 2.43169,
+          "stock_dividend": 0.486338,
+          "fiscal_year": "108",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2020-07-20"
+        },
+        {
+          "ex_date": "2021-07-30",
+          "pay_date": "2021-08-24",
+          "cash_dividend": 3.0,
+          "stock_dividend": 1.0,
+          "fiscal_year": "109",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2021-07-29"
+        },
+        {
+          "ex_date": "2022-05-27",
+          "pay_date": "2022-06-23",
+          "cash_dividend": 5.0,
+          "stock_dividend": 0.0,
+          "fiscal_year": "110",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2022-05-26"
+        },
+        {
+          "ex_date": "2023-04-26",
+          "pay_date": "2023-05-26",
+          "cash_dividend": 1.0,
+          "stock_dividend": 0.0,
+          "fiscal_year": "111",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2023-04-25"
+        },
+        {
+          "ex_date": "2024-04-02",
+          "pay_date": "2024-05-07",
+          "cash_dividend": 3.0,
+          "stock_dividend": 0.0,
+          "fiscal_year": "112",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2024-04-01"
+        },
+        {
+          "ex_date": "2025-04-01",
+          "pay_date": "2025-05-07",
+          "cash_dividend": 2.0,
+          "stock_dividend": 0.0,
+          "fiscal_year": "113",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2025-03-31"
+        },
+        {
+          "ex_date": "2026-05-22",
+          "pay_date": "2026-06-22",
+          "cash_dividend": 2.8,
+          "stock_dividend": 0.0,
+          "fiscal_year": "114",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2026-05-21"
+        }
+      ]
     },
     "3266": {
       "name": "昇陽",
@@ -77137,133 +77439,11 @@
     },
     "3419": {
       "name": "譁裕",
-      "events": [
-        {
-          "ex_date": "2013-09-10",
-          "pay_date": null,
-          "cash_dividend": 0.074052,
-          "stock_dividend": 0.666468,
-          "fiscal_year": "101",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2013-09-09"
-        },
-        {
-          "ex_date": "2017-07-14",
-          "pay_date": "2017-08-09",
-          "cash_dividend": 0.42,
-          "stock_dividend": 0.0,
-          "fiscal_year": "105",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2017-07-13"
-        },
-        {
-          "ex_date": "2021-08-26",
-          "pay_date": "2021-09-22",
-          "cash_dividend": 0.5,
-          "stock_dividend": 0.0,
-          "fiscal_year": "109",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2021-08-25"
-        },
-        {
-          "ex_date": "2023-08-24",
-          "pay_date": "2023-09-22",
-          "cash_dividend": 0.2,
-          "stock_dividend": 0.0,
-          "fiscal_year": "111",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2023-08-23"
-        }
-      ]
+      "events": []
     },
     "3432": {
       "name": "台端",
-      "events": [
-        {
-          "ex_date": "2015-09-21",
-          "pay_date": "2015-10-27",
-          "cash_dividend": 0.5,
-          "stock_dividend": 0.0,
-          "fiscal_year": "103",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2015-09-18"
-        },
-        {
-          "ex_date": "2016-08-26",
-          "pay_date": "2016-09-30",
-          "cash_dividend": 0.2,
-          "stock_dividend": 0.0,
-          "fiscal_year": "104",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2016-08-25"
-        },
-        {
-          "ex_date": "2017-08-30",
-          "pay_date": "2017-09-26",
-          "cash_dividend": 0.1,
-          "stock_dividend": 0.0,
-          "fiscal_year": "105",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2017-08-29"
-        },
-        {
-          "ex_date": "2018-07-19",
-          "pay_date": "2018-08-21",
-          "cash_dividend": 2.0,
-          "stock_dividend": 0.0,
-          "fiscal_year": "106",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2018-07-18"
-        },
-        {
-          "ex_date": "2019-09-17",
-          "pay_date": "2019-10-18",
-          "cash_dividend": 0.5,
-          "stock_dividend": 0.0,
-          "fiscal_year": "107",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2019-09-16"
-        },
-        {
-          "ex_date": "2020-09-23",
-          "pay_date": "2020-10-28",
-          "cash_dividend": 0.3,
-          "stock_dividend": 0.0,
-          "fiscal_year": "108",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2020-09-22"
-        },
-        {
-          "ex_date": "2021-10-06",
-          "pay_date": "2021-11-05",
-          "cash_dividend": 0.25,
-          "stock_dividend": 0.0,
-          "fiscal_year": "109",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2021-10-05"
-        },
-        {
-          "ex_date": "2022-07-29",
-          "pay_date": "2022-08-30",
-          "cash_dividend": 0.5,
-          "stock_dividend": 0.0,
-          "fiscal_year": "110",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2022-07-28"
-        }
-      ]
+      "events": []
     },
     "3437": {
       "name": "榮創",
@@ -208962,158 +209142,7 @@
     },
     "6231": {
       "name": "系微",
-      "events": [
-        {
-          "ex_date": "2012-07-16",
-          "pay_date": null,
-          "cash_dividend": 7.5,
-          "stock_dividend": 0.0,
-          "fiscal_year": "100",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2012-07-13"
-        },
-        {
-          "ex_date": "2013-07-16",
-          "pay_date": null,
-          "cash_dividend": 2.487539,
-          "stock_dividend": 0.0,
-          "fiscal_year": "101",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2013-07-15"
-        },
-        {
-          "ex_date": "2014-07-16",
-          "pay_date": "2014-08-15",
-          "cash_dividend": 0.55,
-          "stock_dividend": 0.0,
-          "fiscal_year": "102",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2014-07-15"
-        },
-        {
-          "ex_date": "2015-07-22",
-          "pay_date": "2015-08-14",
-          "cash_dividend": 0.4,
-          "stock_dividend": 0.0,
-          "fiscal_year": "103",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2015-07-21"
-        },
-        {
-          "ex_date": "2016-07-20",
-          "pay_date": "2016-08-12",
-          "cash_dividend": 0.85,
-          "stock_dividend": 0.0,
-          "fiscal_year": "104",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2016-07-19"
-        },
-        {
-          "ex_date": "2017-07-14",
-          "pay_date": "2017-08-11",
-          "cash_dividend": 0.3,
-          "stock_dividend": 0.0,
-          "fiscal_year": "105",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2017-07-13"
-        },
-        {
-          "ex_date": "2018-07-12",
-          "pay_date": "2018-08-10",
-          "cash_dividend": 0.85,
-          "stock_dividend": 0.0,
-          "fiscal_year": "106",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2018-07-11"
-        },
-        {
-          "ex_date": "2019-07-12",
-          "pay_date": "2019-08-09",
-          "cash_dividend": 1.5,
-          "stock_dividend": 0.0,
-          "fiscal_year": "107",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2019-07-11"
-        },
-        {
-          "ex_date": "2020-07-10",
-          "pay_date": "2020-08-07",
-          "cash_dividend": 2.0,
-          "stock_dividend": 0.0,
-          "fiscal_year": "108",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2020-07-09"
-        },
-        {
-          "ex_date": "2021-08-09",
-          "pay_date": "2021-08-26",
-          "cash_dividend": 3.5,
-          "stock_dividend": 0.0,
-          "fiscal_year": "109",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2021-08-06"
-        },
-        {
-          "ex_date": "2022-07-12",
-          "pay_date": "2022-08-05",
-          "cash_dividend": 5.2,
-          "stock_dividend": 0.0,
-          "fiscal_year": "110",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2022-07-11"
-        },
-        {
-          "ex_date": "2023-07-12",
-          "pay_date": "2023-08-04",
-          "cash_dividend": 6.3,
-          "stock_dividend": 0.0,
-          "fiscal_year": "111",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2023-07-11"
-        },
-        {
-          "ex_date": "2024-07-11",
-          "pay_date": "2024-08-08",
-          "cash_dividend": 2.5,
-          "stock_dividend": 2.0,
-          "fiscal_year": "112",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2024-07-10"
-        },
-        {
-          "ex_date": "2025-07-22",
-          "pay_date": "2025-08-14",
-          "cash_dividend": 6.5,
-          "stock_dividend": 0.0,
-          "fiscal_year": "113",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2025-07-21"
-        },
-        {
-          "ex_date": "2026-07-22",
-          "pay_date": "2026-08-13",
-          "cash_dividend": 5.7,
-          "stock_dividend": 0.0,
-          "fiscal_year": "114",
-          "amount_announced": true,
-          "source": "finmind",
-          "last_buy_date": "2026-07-21"
-        }
-      ]
+      "events": []
     },
     "6233": {
       "name": "旺玖",
@@ -209181,7 +209210,128 @@
     },
     "6294": {
       "name": "智基",
-      "events": []
+      "events": [
+        {
+          "ex_date": "2015-08-26",
+          "pay_date": null,
+          "cash_dividend": 0.0,
+          "stock_dividend": 1.0,
+          "fiscal_year": "103",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2015-08-25"
+        },
+        {
+          "ex_date": "2016-08-26",
+          "pay_date": "2016-09-14",
+          "cash_dividend": 3.8,
+          "stock_dividend": 2.0,
+          "fiscal_year": "104",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2016-08-25"
+        },
+        {
+          "ex_date": "2017-08-22",
+          "pay_date": "2017-09-11",
+          "cash_dividend": 8.0,
+          "stock_dividend": 0.5,
+          "fiscal_year": "105",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2017-08-21"
+        },
+        {
+          "ex_date": "2018-07-26",
+          "pay_date": "2018-08-17",
+          "cash_dividend": 7.5,
+          "stock_dividend": 1.0,
+          "fiscal_year": "106",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2018-07-25"
+        },
+        {
+          "ex_date": "2019-07-03",
+          "pay_date": "2019-07-26",
+          "cash_dividend": 8.0,
+          "stock_dividend": 0.0,
+          "fiscal_year": "107",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2019-07-02"
+        },
+        {
+          "ex_date": "2020-06-29",
+          "pay_date": "2020-07-20",
+          "cash_dividend": 8.0,
+          "stock_dividend": 0.0,
+          "fiscal_year": "108",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2020-06-26"
+        },
+        {
+          "ex_date": "2021-08-04",
+          "pay_date": "2021-09-08",
+          "cash_dividend": 9.0,
+          "stock_dividend": 0.5,
+          "fiscal_year": "109",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2021-08-03"
+        },
+        {
+          "ex_date": "2022-04-14",
+          "pay_date": "2022-05-11",
+          "cash_dividend": 9.5,
+          "stock_dividend": 0.0,
+          "fiscal_year": "110",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2022-04-13"
+        },
+        {
+          "ex_date": "2023-04-14",
+          "pay_date": "2023-05-10",
+          "cash_dividend": 8.8,
+          "stock_dividend": 0.0,
+          "fiscal_year": "111",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2023-04-13"
+        },
+        {
+          "ex_date": "2024-04-11",
+          "pay_date": "2024-05-06",
+          "cash_dividend": 8.0,
+          "stock_dividend": 0.0,
+          "fiscal_year": "112",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2024-04-10"
+        },
+        {
+          "ex_date": "2025-07-31",
+          "pay_date": "2025-09-04",
+          "cash_dividend": 3.2,
+          "stock_dividend": 0.6,
+          "fiscal_year": "113",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2025-07-30"
+        },
+        {
+          "ex_date": "2026-04-16",
+          "pay_date": "2026-05-13",
+          "cash_dividend": 3.0,
+          "stock_dividend": 0.0,
+          "fiscal_year": "114",
+          "amount_announced": true,
+          "source": "finmind",
+          "last_buy_date": "2026-04-15"
+        }
+      ]
     },
     "6411": {
       "name": "晶焱",
